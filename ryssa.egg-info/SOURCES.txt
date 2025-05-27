@@ -1,0 +1,15 @@
+pyproject.toml
+ryssa/__init__.py
+ryssa/ast.py
+ryssa/bytegen.py
+ryssa/cli.py
+ryssa/ir.py
+ryssa/optim.py
+ryssa/ssa.py
+ryssa/vm.py
+ryssa.egg-info/PKG-INFO
+ryssa.egg-info/SOURCES.txt
+ryssa.egg-info/dependency_links.txt
+ryssa.egg-info/requires.txt
+ryssa.egg-info/top_level.txt
+tests/test_compile.py

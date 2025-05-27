@@ -28,7 +28,8 @@ def to_ssa(ast: Program) -> IRModule:
     for stmt in ast.body:
         match stmt:
             case Gate(name, targets):
-                tgt_vals = tuple(qubit_map[t] for t in targets)
+                tgt_vals = tuple(qubit_map.setdefault(q, _Gen.new(q))
+                             for q in targets)
                 block.add(Instr(name.upper(), tgt_vals))
             case Pulse(qubit, dur, amp):
                 vq = qubit_map.setdefault(qubit, _Gen.new(qubit))
