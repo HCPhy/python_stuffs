@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=65", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "ryssa"
 version = "0.1.0"
 description = "Teaching compiler that lowers a pulse DSL to SSA"
 requires-python = ">=3.12"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = ["rich>=13.7"]
 
 [project.optional-dependencies]
